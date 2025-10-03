@@ -1,0 +1,4 @@
+theme: hugo-theme-relearn
+baseURL: 'https://example.org/'
+languageCode: 'de-de'
+title: 'Kosten- und Leistungsrechnung'
