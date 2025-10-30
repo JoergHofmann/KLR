@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="1920"
+   height="1200"
+   viewBox="0 0 508 317.5"
+   version="1.1"
+   id="svg5"
+   inkscape:version="1.2.2 (b0a8486541, 2022-12-01)"
+   sodipodi:docname="teilgebiete-rewe-2.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview7"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     showgrid="false"
+     inkscape:zoom="0.45"
+     inkscape:cx="631.11111"
+     inkscape:cy="627.77778"
+     inkscape:window-width="1920"
+     inkscape:window-height="1139"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs2" />
+  <g
+     inkscape:label="Ebene 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <path
+       style="fill:#d3bc5f;stroke:#000000;stroke-width:0.624903;stroke-linecap:round"
+       id="path354"
+       sodipodi:type="arc"
+       sodipodi:cx="192.26526"
+       sodipodi:cy="171.66672"
+       sodipodi:rx="145.52083"
+       sodipodi:ry="145.52083"
+       sodipodi:start="0"
+       sodipodi:end="1.5707963"
+       sodipodi:arc-type="slice"
+       d="M 337.78609,171.66672 A 145.52083,145.52083 0 0 1 192.26526,317.18755 V 171.66672 Z" />
+    <path
+       style="fill:#d3bc5f;stroke:#000000;stroke-width:0.624903;stroke-linecap:round"
+       id="path356"
+       sodipodi:type="arc"
+       sodipodi:cx="-183.46231"
+       sodipodi:cy="-158.43755"
+       sodipodi:rx="145.52083"
+       sodipodi:ry="145.52083"
+       sodipodi:start="0"
+       sodipodi:end="1.5707963"
+       sodipodi:arc-type="slice"
+       d="M -37.941483,-158.43755 A 145.52083,145.52083 0 0 1 -183.46231,-12.916718 V -158.43755 Z"
+       transform="scale(-1)" />
+    <path
+       style="fill:#d3bc5f;stroke:#000000;stroke-width:0.624903;stroke-linecap:round"
+       id="path358"
+       sodipodi:type="arc"
+       sodipodi:cx="-183.46231"
+       sodipodi:cy="171.66672"
+       sodipodi:rx="145.52083"
+       sodipodi:ry="145.52083"
+       sodipodi:start="0"
+       sodipodi:end="1.5707963"
+       sodipodi:arc-type="slice"
+       d="M -37.941483,171.66672 A 145.52083,145.52083 0 0 1 -183.46231,317.18755 V 171.66672 Z"
+       transform="scale(-1,1)" />
+    <path
+       style="fill:#d3bc5f;stroke:#000000;stroke-width:0.624903;stroke-linecap:round"
+       id="path360"
+       sodipodi:type="arc"
+       sodipodi:cx="192.26526"
+       sodipodi:cy="-158.43755"
+       sodipodi:rx="145.52083"
+       sodipodi:ry="145.52083"
+       sodipodi:start="0"
+       sodipodi:end="1.5707963"
+       sodipodi:arc-type="slice"
+       d="M 337.78609,-158.43755 A 145.52083,145.52083 0 0 1 192.26526,-12.916718 V -158.43755 Z"
+       transform="scale(1,-1)" />
+  </g>
+</svg>

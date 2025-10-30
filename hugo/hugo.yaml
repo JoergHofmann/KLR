@@ -1,4 +1,10 @@
 theme: hugo-theme-relearn
 baseURL: 'https://example.org/'
+security:
+     exec:
+          allow:
+               - ^pandoc$
+markup:
+     defaultMarkdownHandler: pandoc
 languageCode: 'de-de'
 title: 'Kosten- und Leistungsrechnung'

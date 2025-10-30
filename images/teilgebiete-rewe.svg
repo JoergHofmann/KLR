@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="1920"
+   height="1200"
+   viewBox="0 0 507.99999 317.5"
+   version="1.1"
+   id="svg5"
+   inkscape:version="1.2.2 (b0a8486541, 2022-12-01)"
+   sodipodi:docname="teilgebiete-rewe.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview7"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     showgrid="false"
+     inkscape:zoom="0.45"
+     inkscape:cx="1500"
+     inkscape:cy="570"
+     inkscape:window-width="1920"
+     inkscape:window-height="1139"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer4" />
+  <defs
+     id="defs2" />
+  <g
+     inkscape:label="FiBu"
+     inkscape:groupmode="layer"
+     id="layer1"
+     style="display:inline">
+    <path
+       style="display:inline;fill:#d3bc5f;stroke:#000000;stroke-width:2.29168;stroke-linecap:round"
+       id="path234-3"
+       sodipodi:type="arc"
+       sodipodi:cx="-226.84216"
+       sodipodi:cy="-161.80281"
+       sodipodi:rx="143.22916"
+       sodipodi:ry="143.22916"
+       sodipodi:start="0"
+       sodipodi:end="1.5707963"
+       sodipodi:arc-type="slice"
+       d="M -83.613007,-161.80281 A 143.22916,143.22916 0 0 1 -226.84216,-18.573654 V -161.80281 Z"
+       transform="scale(-1)" />
+    <text
+       xml:space="preserve"
+       style="font-weight:200;font-size:13.1163px;font-family:'DejaVu Sans';-inkscape-font-specification:'DejaVu Sans, Ultra-Light';display:inline;fill:#d3bc5f;stroke:#000000;stroke-width:0.531144;stroke-linecap:round"
+       x="119.70531"
+       y="100.41914"
+       id="text664"><tspan
+         sodipodi:role="line"
+         id="tspan662"
+         style="stroke-width:0.531144"
+         x="119.70531"
+         y="100.41914">Buchführung</tspan></text>
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     id="layer2"
+     inkscape:label="KLR"
+     style="display:inline">
+    <path
+       style="display:inline;fill:#bbe1a1;fill-opacity:1;stroke:#000000;stroke-width:2.29167;stroke-linecap:round"
+       id="path234-3-5"
+       sodipodi:type="arc"
+       sodipodi:cx="234.80817"
+       sodipodi:cy="-161.8028"
+       sodipodi:rx="143.22917"
+       sodipodi:ry="143.22917"
+       sodipodi:start="0"
+       sodipodi:end="1.5707963"
+       sodipodi:arc-type="slice"
+       d="M 378.03734,-161.8028 A 143.22917,143.22917 0 0 1 234.80817,-18.573624 V -161.8028 Z"
+       transform="scale(1,-1)" />
+    <text
+       xml:space="preserve"
+       style="font-weight:200;font-size:12.1633px;font-family:'DejaVu Sans';-inkscape-font-specification:'DejaVu Sans, Ultra-Light';display:inline;fill:#d3bc5f;stroke:#000000;stroke-width:0.492546;stroke-linecap:round"
+       x="243.90871"
+       y="95.358559"
+       id="text722"><tspan
+         sodipodi:role="line"
+         id="tspan720"
+         style="stroke-width:0.492546"
+         x="243.90871"
+         y="95.358559">Kosten- und</tspan><tspan
+         sodipodi:role="line"
+         style="stroke-width:0.492546"
+         x="243.90871"
+         y="110.56263"
+         id="tspan724">Leistungsrechnung</tspan></text>
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     id="layer3"
+     inkscape:label="Planung"
+     style="display:inline">
+    <path
+       style="display:inline;fill:#ff5555;stroke:#000000;stroke-width:2.29165;stroke-linecap:round"
+       id="path234-3-3"
+       sodipodi:type="arc"
+       sodipodi:cx="234.80817"
+       sodipodi:cy="168.33955"
+       sodipodi:rx="143.22919"
+       sodipodi:ry="143.22917"
+       sodipodi:start="0"
+       sodipodi:end="1.5707963"
+       sodipodi:arc-type="slice"
+       d="M 378.03735,168.33955 A 143.22919,143.22917 0 0 1 234.80817,311.56873 V 168.33955 Z" />
+    <text
+       xml:space="preserve"
+       style="font-weight:200;font-size:12.8007px;font-family:'DejaVu Sans';-inkscape-font-specification:'DejaVu Sans, Ultra-Light';display:inline;fill:#d3bc5f;stroke:#000000;stroke-width:0.518361;stroke-linecap:round"
+       x="253.69585"
+       y="208.15837"
+       id="text718"><tspan
+         sodipodi:role="line"
+         id="tspan716"
+         style="stroke-width:0.518361"
+         x="253.69585"
+         y="208.15837">Planungs-</tspan><tspan
+         sodipodi:role="line"
+         style="stroke-width:0.518361"
+         x="253.69585"
+         y="224.15924"
+         id="tspan806">rechnung</tspan></text>
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     id="layer4"
+     inkscape:label="Statisk"
+     style="display:inline">
+    <path
+       style="display:inline;fill:#00c4c3;fill-opacity:1;stroke:#000000;stroke-width:2.29166;stroke-linecap:round"
+       id="path234-3-56"
+       sodipodi:type="arc"
+       sodipodi:cx="-226.84216"
+       sodipodi:cy="168.33955"
+       sodipodi:rx="143.22917"
+       sodipodi:ry="143.22917"
+       sodipodi:start="0"
+       sodipodi:end="1.5707963"
+       sodipodi:arc-type="slice"
+       d="M -83.612991,168.33955 A 143.22917,143.22917 0 0 1 -226.84216,311.56873 V 168.33955 Z"
+       transform="scale(-1,1)" />
+    <text
+       xml:space="preserve"
+       style="font-weight:200;font-size:11.8889px;font-family:'DejaVu Sans';-inkscape-font-specification:'DejaVu Sans, Ultra-Light';display:inline;fill:#d3bc5f;stroke:#000000;stroke-width:0.481439;stroke-linecap:round"
+       x="137.18848"
+       y="217.05959"
+       id="text660"><tspan
+         sodipodi:role="line"
+         id="tspan658"
+         style="stroke-width:0.481439"
+         x="137.18848"
+         y="217.05959">Statistik</tspan></text>
+  </g>
+</svg>

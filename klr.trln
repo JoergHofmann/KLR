@@ -1,0 +1,61 @@
+{
+"formats": [
+{
+"fields": [
+{
+"fieldname": "Name",
+"fieldtype": "Text"
+}
+],
+"formatname": "DEFAULT",
+"outputlines": [
+"{*Name*}"
+],
+"titleline": "{*Name*}"
+}
+],
+"nodes": [
+{
+"children": [
+"94688c86ab6b11f08d938c1645c90a87",
+"776f01feab6c11f08d938c1645c90a87",
+"fe852fe8ab6b11f08d938c1645c90a87"
+],
+"data": {
+"Name": "Main"
+},
+"format": "DEFAULT",
+"uid": "2d283ff4ab6a11f08d938c1645c90a87"
+},
+{
+"children": [],
+"data": {
+"Name": "Kostenartenrechnung"
+},
+"format": "DEFAULT",
+"uid": "776f01feab6c11f08d938c1645c90a87"
+},
+{
+"children": [],
+"data": {
+"Name": "Grundbegriffe"
+},
+"format": "DEFAULT",
+"uid": "94688c86ab6b11f08d938c1645c90a87"
+},
+{
+"children": [],
+"data": {
+"Name": "Vollkostenrechnung"
+},
+"format": "DEFAULT",
+"uid": "fe852fe8ab6b11f08d938c1645c90a87"
+}
+],
+"properties": {
+"tlversion": "3.1.5",
+"topnodes": [
+"2d283ff4ab6a11f08d938c1645c90a87"
+]
+}
+}

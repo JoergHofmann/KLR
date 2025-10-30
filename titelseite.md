@@ -1,0 +1,11 @@
+---
+title: @(Projekt.title)
+menuTitle: @(Projekt.shorttitle)
+chapter: true
+weight: 5
+---
+
+![](../assets/images/@(Projekt.wwwCover)){ width=70%}
+
+<p style="text-align:center;">Stand: @(Monat[heute.month].MMMM) @(heute.year) @(br)
+Git: @(GetShortGITHash "")</p>
