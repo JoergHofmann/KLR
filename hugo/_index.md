@@ -1,6 +1,8 @@
 ---
-title: "KLR"
-type: "home"
+title: @(Projekt.title)
+menuTitle: @(Projekt.shorttitle)
+chapter: true
+weight: 5
 ---
 
-This is your new home page.
+@include "titelseite.md"
